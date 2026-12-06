@@ -71,8 +71,8 @@ export LC_ALL=en_IN.UTF-8
 
 source $HOME/.nix-profile/etc/profile.d/hm-session-vars.sh
 
-setopt EXTENDED_GLOB
-setopt NULLGLOB
+# setopt EXTENDED_GLOB
+# setopt NULLGLOB
 
 alias fd="fd -HI"
 alias d="dirs -v | head -10"

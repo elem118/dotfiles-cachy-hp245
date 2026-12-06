@@ -32,6 +32,7 @@ do
   require 'plugins.rainbow-delimeters'
   require 'plugins.keysound'
   require 'plugins.tabout'
+  require 'plugins.bufferline'
   -- require 'plugins.ElmCast_elm-vim'
 end
 
@@ -46,3 +47,4 @@ require 'scripts.tmux_reload'
 require 'scripts.waybar_reload'
 require 'scripts.kmonad_reload'
 require 'scripts.remove_trailing_spaces'
+require 'scripts.commands'

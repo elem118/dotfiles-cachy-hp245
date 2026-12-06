@@ -94,5 +94,5 @@ do
 
   statusline.section_location = function() return '%2l:%-2v' end
 
-  require('mini.tabline').setup()
+  -- require('mini.tabline').setup()
 end

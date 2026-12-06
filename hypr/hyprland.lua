@@ -5,7 +5,8 @@
 -- Set programs that you use
 terminal = "kitty"
 fileManager = "yazi"
-guiFileManager = "nautilus"
+guiFileManager = "luciole"
+-- guiFileManager = "nautilus"
 menu = "hyprlauncher"
 browser = "firefox"
 
