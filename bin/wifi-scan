@@ -1,0 +1,2 @@
+#!/usr/bin/env sh
+iwctl station wlan0 scan
