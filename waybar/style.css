@@ -108,6 +108,7 @@ button:hover {
 }
 
 #window,
+#scratchpad,
 #workspaces {
     margin: 0 4px;
 }

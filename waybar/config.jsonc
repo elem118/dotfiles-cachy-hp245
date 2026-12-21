@@ -38,7 +38,9 @@
     "hyprland/workspaces": {
         "tooltip" : true,
         "on-scroll-up": "hyprctl eval 'hl.dispatch(hl.dsp.focus({workspace = \"e-1\"}))'",
-        "on-scroll-down": "hyprctl eval 'hl.dispatch(hl.dsp.focus({workspace = \"e+1\"}))'"
+        "on-scroll-down": "hyprctl eval 'hl.dispatch(hl.dsp.focus({workspace = \"e+1\"}))'",
+        "show-special": true,
+        "special-visible-only": true
     },
     "hyprland/window": {
         "tooltip" : false,
@@ -98,7 +100,7 @@
     },
     "tray": {
         // "icon-size": 21,
-        "spacing": 10,
+        "spacing": 10
         // "icons": {
         //   "blueman": "bluetooth",
         //   "TelegramDesktop": "$HOME/.local/share/icons/hicolor/16x16/apps/telegram.png"

@@ -68,10 +68,11 @@ do
   vim.keymap.set("n", "<leader>rcz", ":e ~/.zshrc<CR>", { desc = "Configure zsh" })
   vim.keymap.set("n", "<leader>rct", ":e ~/.config/tmux/.tmux.conf<CR>", { desc = "Configure tmux" })
   vim.keymap.set("n", "<leader>rcg", ":e ~/.ghci<CR>", { desc = "Configure ghci" })
-  vim.keymap.set("n", "<leader>rckm", ":e ~/.config/kmonad/elempad_2.kbd<CR>", { desc = "Configure kmonad config" })
-  vim.keymap.set("n", "<leader>rcki", ":e ~/.config/kitty/kitty.conf<CR>", { desc = "Configure kitty config" })
-  vim.keymap.set("n", "<leader>rcx", ":e ~/.config/xremap/config.yml<CR>", { desc = "Configure xremap config"})
-  vim.keymap.set("n", "<leader>rcn", ":e ~/.config/nix/nix.conf<CR>", { desc = "Configure nix config"})
+  vim.keymap.set("n", "<leader>rckm", ":e ~/.config/kmonad/elempad_2.kbd<CR>", { desc = "Configure kmonad" })
+  vim.keymap.set("n", "<leader>rcki", ":e ~/.config/kitty/kitty.conf<CR>", { desc = "Configure kitty" })
+  vim.keymap.set("n", "<leader>rcx", ":e ~/.config/xremap/config.yml<CR>", { desc = "Configure xremap"})
+  vim.keymap.set("n", "<leader>rcn", ":e ~/.config/nix/nix.conf<CR>", { desc = "Configure nix"})
+  vim.keymap.set("n", "<leader>rcw", ":e ~/.config/waybar/config.jsonc<CR>", { desc = "Configure waybar"})
 
   vim.keymap.set("n", "<leader>pwd", ":lcd %:h<CR>", { desc = "Change directory of current window to current file location" })
 

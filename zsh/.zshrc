@@ -86,3 +86,11 @@ alias 7='cd -7'
 alias 8='cd -8'
 alias 9='cd -9'
 
+# create z and zi for current shell instance
+eval "$(zoxide init zsh)"
+
+export FZF_COMPLETION_TRIGGER='..'
+
+# fzf integration in zsh
+source <(fzf --zsh)
+source ~/.config/zsh/functions.zsh
